@@ -11,3 +11,5 @@ s = "this is an amazing string"
 c = b + a
 
 n = "new string"
+
+hello = "hello there"
