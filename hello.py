@@ -4,7 +4,7 @@ a = 100.5
 
 s = "something to revert"
 
-b = a**2 + 1000
+b = a**2 + 10
 
 s = "this is an amazing string"
 
